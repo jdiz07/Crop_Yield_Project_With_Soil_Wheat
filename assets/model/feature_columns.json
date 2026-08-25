@@ -1,0 +1,44 @@
+{
+  "numeric_cols": [
+    "Nitrogen",
+    "Phosphorus",
+    "Potassium",
+    "Soil_pH",
+    "Temperature_C",
+    "Humidity_pct",
+    "Rainfall_mm",
+    "Area_Hectares"
+  ],
+  "categorical_cols": [
+    "Soil_Type",
+    "Crop_Type"
+  ],
+  "feature_order": [
+    "Nitrogen",
+    "Phosphorus",
+    "Potassium",
+    "Soil_pH",
+    "Temperature_C",
+    "Humidity_pct",
+    "Rainfall_mm",
+    "Area_Hectares",
+    "Soil_Type_enc",
+    "Crop_Type_enc"
+  ],
+  "target_col": "Yield_tonnes_per_hectare",
+  "soil_classes": [
+    "Clay",
+    "Loamy",
+    "Peaty",
+    "Sandy",
+    "Silty"
+  ],
+  "crop_classes": [
+    "Barley",
+    "Cotton",
+    "Maize",
+    "Rice",
+    "Sugarcane",
+    "Wheat"
+  ]
+}
